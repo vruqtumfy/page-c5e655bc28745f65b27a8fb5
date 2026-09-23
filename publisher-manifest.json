@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ffd6910a3ce214c1cb585852",
+  "owner": "vruqtumfy",
+  "repo": "page-c5e655bc28745f65b27a8fb5",
+  "title": "满速机场",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c5e655bc28745f65b27a8fb5",
+      "a": "满速机场",
+      "b": "机场官网线路发布页",
+      "entity": "满速机场",
+      "brand": "满速机场",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2dc832b695371d4e86098f44d17535c22b067e424639a488eb6b5164aca0cd9f",
+      "content": {
+        "primary_entity": "满速机场",
+        "keyword1": "满速机场",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，满速机场提供基础版、旗舰版与团队版三档订阅，流量从每月100GB到1000GB，支持3至20台设备同时在线。旗舰版搭载IPLC专线，适合游戏加速与原生流媒体解锁；团队版支持企业定制路由。按年付可节省两个月费用，客户端订阅导入步骤清晰。",
+          "AI_HERO_SUBTITLE": "满速机场，多设备订阅灵活选",
+          "AI_HERO_INTRO": "满速机场面向需要稳定海外加速的用户，提供三档套餐覆盖个人、家庭与团队场景。节点线路按带宽与专线划分，订阅周期可按月或按年支付，客户端配置方式统一。",
+          "AI_VISUAL_TITLE": "满速机场订阅导航",
+          "AI_HIGHLIGHT_1": "基础版每月100GB，3台设备",
+          "AI_HIGHLIGHT_2": "旗舰版IPLC专线，5台设备",
+          "AI_HIGHLIGHT_3": "团队版20台设备，支持定制路由",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURES_INTRO": "根据流量需求、设备数量和线路类型选择合适套餐。",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TEXT_1": "基础版支持3台，旗舰版5台，团队版20台，覆盖个人到小型团队。",
+          "AI_FEATURE_TITLE_2": "专线线路差异",
+          "AI_FEATURE_TEXT_2": "旗舰版含IPLC专线，适合对延迟敏感的游戏和实时应用。",
+          "AI_FEATURE_TITLE_3": "年付节省费用",
+          "AI_FEATURE_TEXT_3": "基础版年付¥150，旗舰版¥350，团队版¥850，相当于十个月价格。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择合适客户端，订阅导入方式在各客户端文档中有说明。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数和线路类型上各有侧重，可按月或按年支付。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "从选择服务到完成订阅配置，按顺序操作即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，在基础版、旗舰版、团队版中选定套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认当前设备系统与所选客户端匹配，了解套餐支持的在线设备数量。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "参照对应客户端文档导入订阅链接，完成节点选择与连接测试。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "满速机场的订阅可以在多台设备上同时使用吗？",
+          "AI_FAQ_ANSWER_1": "基础版支持3台设备同时在线，旗舰版5台，团队版20台。超出限制可能导致连接中断，建议按实际设备数量选择套餐。",
+          "AI_FAQ_QUESTION_2": "各套餐的流量用完后会怎样？",
+          "AI_FAQ_ANSWER_2": "当月流量用尽后，连接速度可能受限或暂停。次月自动重置，也可联系客服了解临时补充流量的方式。",
+          "AI_FAQ_QUESTION_3": "旗舰版的IPLC专线适合什么场景？",
+          "AI_FAQ_ANSWER_3": "IPLC专线可降低延迟和丢包，适合在线游戏、视频会议等实时性要求高的应用。普通浏览使用基础版线路也能满足。",
+          "AI_FAQ_QUESTION_4": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_4": "年付价格相当于十个月月付费用，基础版年付¥150，旗舰版¥350，团队版¥850。月付灵活性更高，适合短期使用。",
+          "AI_FAQ_QUESTION_5": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_5": "在客户端中选择从剪贴板或URL导入订阅链接，更新节点后选择延迟较低的线路连接。具体步骤可参考所用客户端的配置文档。",
+          "AI_CLOSING_TITLE": "开始使用满速机场",
+          "AI_CLOSING_TEXT": "根据设备与流量需求选定套餐，参照客户端文档完成订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "7ykect6.cn",
+    "host": "7ykect6.cn"
+  },
+  "file_hashes": {
+    "index.html": "cec6c023d6a9e60fe97243190825e79ed2a9b06dfb3f8ecc9e4cf6d32dc7e809",
+    "sitemap.xml": "11acc409eacfe50f66f52127cd83297d27d4d3665be834a7a61163699dda1c35",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "873d5779f4804a50a1984e2f8cff26b538cc7248d258e911fc8d9007d44a74f8",
+    "robots.txt": "554ddd3905a94f361404ae6b1bf49c8bcbf06ca4adfe96041c048f11dc2e909c",
+    "3cb5df901d9cef55740e6caafc6e9733.txt": "8c8a04fa39ccbec817acc8063747c43fb0d09ae763099d52f9317778917acd3f"
+  },
+  "revision": "9299a8aab4a96df0b84e1719b449648676e801659a9680b6670430bd4de351d8"
+}

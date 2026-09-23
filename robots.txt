@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://7ykect6.cn/sitemap.xml
